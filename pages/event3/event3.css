@@ -798,3 +798,11 @@ ul {
         text-align: center;
     }
 }
+@media screen and (max-width:1075px) {
+    .s101{
+        display: none;
+    }
+    .s99{
+        display: none;
+    }
+}
